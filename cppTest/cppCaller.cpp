@@ -14,9 +14,9 @@
  ***************************************************************************/
 #include <iostream>
 
-//#define USE_UTILIX9
-#ifdef USE_UTILIX9
-#include "utilx9.h"
+//#define USE_UTILISX9
+#ifdef USE_UTILISX9
+#include "utilsx9.h"
 #endif
 
 #define USE_CPP_HELLOWORLD
@@ -36,7 +36,7 @@
 
 using namespace std;
 
-#ifdef USE_UTILIX9
+#ifdef USE_UTILISX9
 static void *thread_handler(void *user)
 {
 	ThreadX_t *tidx_req = (ThreadX_t*)user;
@@ -101,7 +101,7 @@ int main(int argc, char** argv)
 	lanka.whoAreyou();
 #endif
 
-#ifdef USE_UTILIX9
+#ifdef USE_UTILISX9
 	// call C
 	unsigned char payload[] = { 0xFF,0xFE,0x7B,0x22,0x75,0x73,0x65,0x72,0x22,0x3A,0x22,0x6C,0x61,0x6E,0x6B,0x61,0x22,0x7D,0xFF,0xFF };
 	unsigned short cksum = buf_cksum((unsigned short *)payload, 20);

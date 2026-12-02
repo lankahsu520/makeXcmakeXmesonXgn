@@ -33,6 +33,7 @@ CFLAGS += \
 					-Wno-format-truncation
 endif
 LDFLAGS += \
+					-fPIC \
 					-Wl,-rpath,./ \
 					-L./
 ARFLAGS = rcs
